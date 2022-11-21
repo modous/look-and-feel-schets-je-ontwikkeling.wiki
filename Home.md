@@ -1,5 +1,10 @@
 Welcome to the look-and-feel-schets-je-ontwikkeling wiki!
 
+Tijdlijn:
+![20221121_123646](https://user-images.githubusercontent.com/34092733/203041995-5857d0b0-f4d3-4b22-a375-feab31bf103f.jpg)
+
+
+
 Hierbij mijn schetsen:
 
 ![20221121_110730](https://user-images.githubusercontent.com/34092733/203039151-82695da3-2496-422c-abe5-00555b164b9a.jpg)
